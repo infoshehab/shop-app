@@ -1,0 +1,13 @@
+name: shophisab
+description: ShopHisab
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.5.0
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.4.1
+  path: ^1.9.0
+flutter:
+  uses-material-design: true
